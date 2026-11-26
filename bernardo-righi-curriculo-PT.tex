@@ -18,22 +18,22 @@
 \definecolor{chipfg}{HTML}{1D4ED8}
 
 \hypersetup{colorlinks=true,urlcolor=acc,linkcolor=acc,
-  pdfauthor={Bernardo Micol Righi},pdftitle={Bernardo Righi Curriculo}}
+  pdfauthor={Bernardo Micol Righi},pdftitle={Bernardo Righi Currículo}}
 
 \setlength\parindent{0pt}\setlength\parskip{0pt}
 \pagestyle{empty}
 
 \newcommand\chip[1]{\tikz[baseline=(X.base)]{\node[fill=chipbg,rounded corners=2.5pt,inner xsep=5pt,inner ysep=2.5pt,draw=none] (X) {\color{chipfg}\fontsize{8.3pt}{8.3pt}\selectfont #1};}\hspace{2.5pt}}
 
-\newcommand\sect[1]{\vspace{9pt}{\color{accdark}\bfseries\fontsize{11.5pt}{13pt}\selectfont #1}%
-  \par\vspace{1.5pt}{\color{rule}\hrule height .7pt}\vspace{5pt}}
+\newcommand\sect[1]{\vspace{4pt}{\color{accdark}\bfseries\fontsize{11.5pt}{13pt}\selectfont #1}%
+  \par\vspace{1.5pt}{\color{rule}\hrule height .7pt}\vspace{4pt}}
 
 \newcommand\orgline[1]{{\color{acc}\underline{#1}}\par\vspace{1pt}}
 
 \newcommand\datesline[1]{{\color{textgray}\itshape\fontsize{8.7pt}{10.5pt}\selectfont #1}\par\vspace{3pt}}
 
 \newenvironment{bullets}{%
-  \begin{itemize}[leftmargin=4.2mm,label={\color{acc}\fontsize{8pt}{8pt}\selectfont --},itemsep=3pt,topsep=1pt,parsep=0pt]
+  \begin{itemize}[leftmargin=4.2mm,label={\color{acc}\fontsize{8pt}{8pt}\selectfont --},itemsep=2pt,topsep=1pt,parsep=0pt]
 }{\end{itemize}\vspace{2pt}}
 
 \newcommand\projtitle[3]{% title, stack, github-url-text
@@ -51,109 +51,109 @@
 }
 \end{minipage}}
 
-\vspace{10pt}
+\vspace{2pt}
 
 \sect{\faUser\ RESUMO PROFISSIONAL}
 {\fontsize{9.5pt}{13.5pt}\selectfont
-Desenvolvedor back-end com 2 anos de experiencia em Python, IA e automacao. Pesquisador na Unisinos em parceria
+Desenvolvedor back-end com 2 anos de experiência em Python, IA e automação. Pesquisador na Unisinos em parceria
 com a Dell, focado em observabilidade de agentes LLM usando LangChain e OpenTelemetry. Co-fundador do \href{https://discord.gg/}{Servidor dos Programadores}, uma das
-top-6 comunidades dev do Brasil no Discord (18 mil+ membros). Tambem crio conteudo sobre programacao e IA como
-tech influencer. Fluente em ingles.}
+top-6 comunidades dev do Brasil no Discord (18 mil+ membros). Também crio conteúdo sobre programação e IA como
+tech influencer. Fluente em inglês.}
 
-\sect{\faBriefcase\ EXPERIENCIA PROFISSIONAL}
+\sect{\faBriefcase\ EXPERIÊNCIA PROFISSIONAL}
 
 {\bfseries\fontsize{10.5pt}{13pt}\selectfont Pesquisador --- Agentes de IA \& Observabilidade}\par\vspace{1pt}
 \orgline{Unisinos / Dell Technologies}
 \datesline{Jun 2026 -- Atual \textperiodcentered\ Remoto}
 \begin{bullets}
-  \item\fontsize{9.5pt}{13.5pt}\selectfont Pesquisando padroes de observabilidade para sistemas multiagente, estudando como rastrear comportamento, latencia e falhas de agentes de IA em producao.
-  \item\fontsize{9.5pt}{13.5pt}\selectfont Investigando estrategias para rastrear chamadas de ferramentas, transferencias entre agentes (handoffs) e propagacao de contexto --- projeto em fase de pesquisa e prototipagem de arquitetura junto ao time da Dell.
-  \item\fontsize{9.5pt}{13.5pt}\selectfont Entreguei um estudo comparativo de 6 pipelines de clusterizacao por embeddings (K-Means, UMAP, PaCMAP, LocalMAP, densMAP + HDBSCAN) sobre dados reais de atendimento, com validacao estatistica (trustworthiness, DBCV) fundamentada na literatura cientifica, orientando a abordagem do time para descoberta automatica de topicos.
+  \item\fontsize{9.5pt}{13.5pt}\selectfont Pesquisando padrões de observabilidade para sistemas multiagente, estudando como rastrear comportamento, latência e falhas de agentes de IA em produção.
+  \item\fontsize{9.5pt}{13.5pt}\selectfont Investigando estratégias para rastrear chamadas de ferramentas, transferências entre agentes (handoffs) e propagação de contexto --- projeto em fase de pesquisa e prototipagem de arquitetura junto ao time da Dell.
+  \item\fontsize{9.5pt}{13.5pt}\selectfont Entreguei um estudo comparativo de 6 pipelines de clusterização por embeddings (K-Means, UMAP, PaCMAP, LocalMAP, densMAP + HDBSCAN) sobre dados reais de atendimento, com validação estatística (trustworthiness, DBCV) fundamentada na literatura científica, orientando a abordagem do time para descoberta automática de tópicos.
+  \item\fontsize{9.5pt}{13.5pt}\selectfont Automatizei a rotulagem da taxonomia com um LLM de 235B parâmetros (Qwen, via API) e prompt anti-alucinação, classificando milhares de prompts reais em categorias coerentes sem alucinações nem erros de formato; comparando embeddings (BGE inglês vs multilíngue), diagnostiquei e corrigi clusters que se agrupavam por idioma em vez de tema.
 \end{bullets}
 
 {\bfseries\fontsize{10.5pt}{13pt}\selectfont Co-fundador \& Desenvolvedor Back-End}\par\vspace{1pt}
 \orgline{Servidor dos Programadores}
 \datesline{Jun 2022 -- Atual \textperiodcentered\ Remoto}
 \begin{bullets}
-  \item\fontsize{9.5pt}{13.5pt}\selectfont A comunidade crescia rapido, mas perdia membros por onboarding e moderacao fracos --- construi bots em Python/Discord.py que automatizaram boas-vindas e suporte tecnico, melhorando a retencao e reduzindo o trabalho manual do time.
-  \item\fontsize{9.5pt}{13.5pt}\selectfont Com o crescimento acelerado, a infraestrutura passou a exigir deploys sem downtime --- montei pipelines de CI/CD com GitHub Actions que testam e publicam atualizacoes automaticamente a cada push, eliminando deploys manuais.
-  \item\fontsize{9.5pt}{13.5pt}\selectfont Liderei a organizacao de eventos tecnicos com patrocinadores como Alura, Shard Cloud e Hostinger, coordenando palestrantes e sessoes ao vivo para 18 mil+ desenvolvedores.
+  \item\fontsize{9.5pt}{13.5pt}\selectfont A comunidade crescia rápido, mas perdia membros por onboarding e moderação fracos --- construí bots em Python/\allowbreak Discord.py que automatizaram boas-vindas e suporte técnico, melhorando a retenção e reduzindo o trabalho manual do time.
+  \item\fontsize{9.5pt}{13.5pt}\selectfont Com o crescimento acelerado, a infraestrutura passou a exigir deploys sem downtime --- montei pipelines de CI/CD com GitHub Actions que testam e publicam atualizações automaticamente a cada push, eliminando deploys manuais.
+  \item\fontsize{9.5pt}{13.5pt}\selectfont Liderei a organização de eventos técnicos com patrocinadores como Alura, Shard Cloud e Hostinger, coordenando palestrantes e sessões ao vivo para 18 mil+ desenvolvedores.
 \end{bullets}
 
-\sect{\faCogs\ HABILIDADES TECNICAS}
+\sect{\faCogs\ HABILIDADES TÉCNICAS}
 {\fontsize{9pt}{15pt}\selectfont
-\textbf{Linguagens:} \chip{Python}\chip{Java}\chip{C}\chip{C++}\chip{JavaScript}\chip{SQL}\par\vspace{4pt}
-\textbf{IA \& Agentes:} \chip{LangChain}\chip{LangGraph}\chip{LCEL}\chip{RAG}\chip{LLMs}\chip{scikit-learn}\par\vspace{4pt}
-\textbf{Observabilidade:} \chip{OpenTelemetry}\chip{Jaeger}\chip{Grafana}\chip{Agent Tracing}\par\vspace{4pt}
-\textbf{DevOps \& Infra:} \chip{Docker}\chip{GitHub Actions}\chip{CI/CD}\chip{Git}\chip{Linux}\par\vspace{4pt}
-\textbf{Frameworks:} \chip{Spring Boot}\chip{Django}\chip{Flask}\chip{Discord.py}\par\vspace{4pt}
+\textbf{Linguagens:} \chip{Python}\chip{Java}\chip{C}\chip{C++}\chip{JavaScript}\chip{SQL}\par\vspace{2.5pt}
+\textbf{IA \& Agentes:} \chip{LangChain}\chip{LangGraph}\chip{LCEL}\chip{RAG}\chip{LLMs}\chip{scikit-learn}\par\vspace{2.5pt}
+\textbf{Observabilidade:} \chip{OpenTelemetry}\chip{Jaeger}\chip{Grafana}\chip{Agent Tracing}\par\vspace{2.5pt}
+\textbf{DevOps \& Infra:} \chip{Docker}\chip{GitHub Actions}\chip{CI/CD}\chip{Git}\chip{Linux}\par\vspace{2.5pt}
+\textbf{Frameworks:} \chip{Spring Boot}\chip{Django}\chip{Flask}\chip{Discord.py}\par\vspace{2.5pt}
 \textbf{Bancos de Dados:} \chip{MySQL}\chip{JPA / Hibernate}
 }
 
-\sect{\faGraduationCap\ FORMACAO}
-{\bfseries\fontsize{10.5pt}{13pt}\selectfont Bacharelado em Ciencia da Computacao}\par\vspace{1pt}
+\sect{\faGraduationCap\ FORMAÇÃO}
+{\bfseries\fontsize{10.5pt}{13pt}\selectfont Bacharelado em Ciência da Computação}\par\vspace{1pt}
 {\fontsize{9pt}{12pt}\selectfont\itshape Universidade do Vale do Rio dos Sinos (Unisinos)\/}\par
-{\fontsize{9pt}{12pt}\selectfont Fev 2026 -- Atual \textperiodcentered\ Sao Leopoldo, Brasil \textperiodcentered\ \href{https://lattes.cnpq.br/8608406696939587}{lattes.cnpq.br/8608406696939587}}
+{\fontsize{9pt}{12pt}\selectfont Fev 2026 -- Atual \textperiodcentered\ São Leopoldo, Brasil \textperiodcentered\ \href{https://lattes.cnpq.br/8608406696939587}{lattes.cnpq.br/8608406696939587}}
 
-\sect{\faBook\ CURSOS \& CERTIFICACOES}
+\sect{\faBook\ CURSOS \& CERTIFICAÇÕES}
 {\fontsize{9.5pt}{13.5pt}\selectfont
-Maratona Java (Java Virado no Jiraya) \textperiodcentered\ Python Mundo 1, 2 e 3 \textperiodcentered\ HTML5 \& CSS3 (Curso em Video) \textperiodcentered\ Imersao DevOps \&
-Python (Alura) \textperiodcentered\ Design and Social Enterprise HDSE Leadership (Lehigh University)}
+Claude Code in Action (Anthropic) \textperiodcentered\ Design and Social Enterprise HDSE Leadership (Lehigh University) \textperiodcentered\ Imersão DevOps \& Python (Alura) \textperiodcentered\ Maratona Java (Java Virado no Jiraya) \textperiodcentered\ Python Mundo 1, 2 e 3 \textperiodcentered\ HTML5 \& CSS3 (Curso em Vídeo) \textperiodcentered\ Unisinos Conecta 2026 (extensão universitária)}
 
 \sect{\faLanguage\ IDIOMAS}
 {\fontsize{9.5pt}{13.5pt}\selectfont
-\textbf{Portugues} --- Nativo ~~$\vert$~~ \textbf{Ingles} --- Fluente (C1) ~~$\vert$~~ \textbf{Espanhol} --- Intermediario (B1)}
+\textbf{Português} --- Nativo ~~$\vert$~~ \textbf{Inglês} --- Fluente (C1) ~~$\vert$~~ \textbf{Espanhol} --- Intermediário (B1)}
 
 \newpage
 \vspace*{4mm}
 
 \sect{\faRocket\ PROJETOS}
 
-\projtitle{Agente de Suporte Tecnico com IA}{Python \textperiodcentered\ LLMs \textperiodcentered\ OpenAI GPT-4o \textperiodcentered\ APIs RESTful}{github.com/righibe/technical-suport-Agent}
+\projtitle{Agente de Suporte Técnico com IA}{Python \textperiodcentered\ LLMs \textperiodcentered\ OpenAI GPT-4o \textperiodcentered\ APIs RESTful}{github.com/righibe/technical-suport-Agent}
 \begin{bullets}
-  \item\fontsize{9.5pt}{13.5pt}\selectfont Situacao: chamados de suporte tecnico de primeiro nivel precisavam de triagem mais rapida, sem depender de um atendente humano.
-  \item\fontsize{9.5pt}{13.5pt}\selectfont Acao: construi um agente autonomo em Python usando GPT-4o para interpretar os chamados e gerar respostas contextuais via APIs RESTful.
-  \item\fontsize{9.5pt}{13.5pt}\selectfont Resultado: automatizei respostas de primeiro nivel para casos comuns, sem escalonamento humano.
+  \item\fontsize{9.5pt}{13.5pt}\selectfont Situação: chamados de suporte técnico de primeiro nível precisavam de triagem mais rápida, sem depender de um atendente humano.
+  \item\fontsize{9.5pt}{13.5pt}\selectfont Ação: construí um agente autônomo em Python usando GPT-4o para interpretar os chamados e gerar respostas contextuais via APIs RESTful.
+  \item\fontsize{9.5pt}{13.5pt}\selectfont Resultado: automatizei respostas de primeiro nível para casos comuns, sem escalonamento humano.
 \end{bullets}
 
 \projtitle{Pipeline de CI/CD em Python}{Python \textperiodcentered\ GitHub Actions \textperiodcentered\ Docker \textperiodcentered\ Flask}{github.com/righibe/ci-cd-pipeline-python}
 \begin{bullets}
-  \item\fontsize{9.5pt}{13.5pt}\selectfont Situacao: nao havia processo automatizado de testes ou deploy --- cada atualizacao era um risco de bug em producao.
-  \item\fontsize{9.5pt}{13.5pt}\selectfont Acao: construi um pipeline completo com GitHub Actions e Docker, rodando testes automaticos a cada push e fazendo deploy no container so se tudo passasse.
-  \item\fontsize{9.5pt}{13.5pt}\selectfont Resultado: eliminei os deploys manuais e ganhei a garantia de que so codigo validado chegava ao ambiente.
+  \item\fontsize{9.5pt}{13.5pt}\selectfont Situação: não havia processo automatizado de testes ou deploy --- cada atualização era um risco de bug em produção.
+  \item\fontsize{9.5pt}{13.5pt}\selectfont Ação: construí um pipeline completo com GitHub Actions e Docker, rodando testes automáticos a cada push e fazendo deploy no container só se tudo passasse.
+  \item\fontsize{9.5pt}{13.5pt}\selectfont Resultado: eliminei os deploys manuais e ganhei a garantia de que só código validado chegava ao ambiente.
 \end{bullets}
 
 \projtitle{Bot de IA Generativa para Discord}{Python \textperiodcentered\ Discord.py \textperiodcentered\ API de LLM open-source}{github.com/righibe/bot-discord-IAgenerativa}
 \begin{bullets}
-  \item\fontsize{9.5pt}{13.5pt}\selectfont Situacao: a comunidade queria suporte de IA em tempo real dentro do Discord, sem depender de APIs pagas.
-  \item\fontsize{9.5pt}{13.5pt}\selectfont Acao: construi um bot com Discord.py integrando uma API de IA generativa open-source, com contexto de conversa multi-turno.
+  \item\fontsize{9.5pt}{13.5pt}\selectfont Situação: a comunidade queria suporte de IA em tempo real dentro do Discord, sem depender de APIs pagas.
+  \item\fontsize{9.5pt}{13.5pt}\selectfont Ação: construí um bot com Discord.py integrando uma API de IA generativa open-source, com contexto de conversa multi-turno.
   \item\fontsize{9.5pt}{13.5pt}\selectfont Resultado: dei suporte de IA gratuito e em tempo real a 18 mil+ membros da comunidade, direto no servidor.
 \end{bullets}
 
-\projtitle{Predicao de Precos de Imoveis --- Sao Paulo}{Python \textperiodcentered\ scikit-learn \textperiodcentered\ Decision Tree \textperiodcentered\ Random Forest}{github.com/righibe/predict-prices-sp}
+\projtitle{Predição de Preços de Imóveis --- São Paulo}{Python \textperiodcentered\ scikit-learn \textperiodcentered\ Decision Tree \textperiodcentered\ Random Forest}{github.com/righibe/predict-prices-sp}
 \begin{bullets}
-  \item\fontsize{9.5pt}{13.5pt}\selectfont Situacao: queria aplicar ML supervisionado a um problema real, indo alem da teoria.
-  \item\fontsize{9.5pt}{13.5pt}\selectfont Acao: treinei e comparei Decision Tree e Random Forest com scikit-learn para prever precos de imoveis em Sao Paulo, analisando a importancia das features.
-  \item\fontsize{9.5pt}{13.5pt}\selectfont Resultado: identifiquei localizacao e metragem como as variaveis dominantes e consolidei minha base pratica em regressao.
+  \item\fontsize{9.5pt}{13.5pt}\selectfont Situação: queria aplicar ML supervisionado a um problema real, indo além da teoria.
+  \item\fontsize{9.5pt}{13.5pt}\selectfont Ação: treinei e comparei Decision Tree e Random Forest com scikit-learn para prever preços de imóveis em São Paulo, analisando a importância das features.
+  \item\fontsize{9.5pt}{13.5pt}\selectfont Resultado: identifiquei localização e metragem como as variáveis dominantes e consolidei minha base prática em regressão.
 \end{bullets}
 
 \projtitle{API REST CRUD --- Django \& SQL}{Python \textperiodcentered\ Django \textperiodcentered\ REST Framework \textperiodcentered\ MySQL}{github.com/righibe/CRUD-Python-Django}
 \begin{bullets}
-  \item\fontsize{9.5pt}{13.5pt}\selectfont Situacao: precisava de pratica com o ORM do Django e padroes REST alem do Flask.
-  \item\fontsize{9.5pt}{13.5pt}\selectfont Acao: construi uma API REST CRUD completa com Django conectada a um banco SQL, estruturando validacao e serializacao.
-  \item\fontsize{9.5pt}{13.5pt}\selectfont Resultado: consolidei os fundamentos de Django e padroes de design de API REST transferiveis para producao.
+  \item\fontsize{9.5pt}{13.5pt}\selectfont Situação: precisava de prática com o ORM do Django e padrões REST além do Flask.
+  \item\fontsize{9.5pt}{13.5pt}\selectfont Ação: construí uma API REST CRUD completa com Django conectada a um banco SQL, estruturando validação e serialização.
+  \item\fontsize{9.5pt}{13.5pt}\selectfont Resultado: consolidei os fundamentos de Django e padrões de design de API REST transferíveis para produção.
 \end{bullets}
 
 \projtitle{API REST de Cadastro de Pessoas --- Java}{Java \textperiodcentered\ Spring Boot \textperiodcentered\ JPA / Hibernate \textperiodcentered\ Spring Web}{github.com/righibe/Cadastro-pessoas}
 \begin{bullets}
-  \item\fontsize{9.5pt}{13.5pt}\selectfont Situacao: eu so tinha experiencia em Python e precisava entender o ecossistema Java.
-  \item\fontsize{9.5pt}{13.5pt}\selectfont Acao: construi uma API REST do zero com Spring Boot e JPA, seguindo o fluxo Controller $\rightarrow$ Service $\rightarrow$ Repository com DTO e ORM.
-  \item\fontsize{9.5pt}{13.5pt}\selectfont Resultado: uma base solida em Java e clareza sobre o padrao MVC para projetos corporativos.
+  \item\fontsize{9.5pt}{13.5pt}\selectfont Situação: eu só tinha experiência em Python e precisava entender o ecossistema Java.
+  \item\fontsize{9.5pt}{13.5pt}\selectfont Ação: construí uma API REST do zero com Spring Boot e JPA, seguindo o fluxo Controller $\rightarrow$ Service $\rightarrow$ Repository com DTO e ORM.
+  \item\fontsize{9.5pt}{13.5pt}\selectfont Resultado: uma base sólida em Java e clareza sobre o padrão MVC para projetos corporativos.
 \end{bullets}
 
 \vfill
 {\color{rule}\hrule height .5pt}\vspace{2.5mm}
 {\color{textgray}\fontsize{8pt}{10pt}\selectfont
-\href{https://righi.dev}{righi.dev} \textperiodcentered\ \href{https://github.com/righibe}{github.com/righibe} \textperiodcentered\ \href{https://linkedin.com/in/bernardo-righi}{linkedin.com/in/bernardo-righi} \textperiodcentered\ \href{https://lattes.cnpq.br/8608406696939587}{lattes.cnpq.br/8608406696939587} \textperiodcentered\ Atualizado em junho de 2026}
+\href{https://righi.dev}{righi.dev} \textperiodcentered\ \href{https://github.com/righibe}{github.com/righibe} \textperiodcentered\ \href{https://linkedin.com/in/bernardo-righi}{linkedin.com/in/bernardo-righi} \textperiodcentered\ \href{https://lattes.cnpq.br/8608406696939587}{lattes.cnpq.br/8608406696939587} \textperiodcentered\ Atualizado em outubro de 2026}
 
 \end{document}
